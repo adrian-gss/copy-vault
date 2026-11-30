@@ -1,5 +1,5 @@
 {
-  "counter": 171,
+  "counter": 172,
   "posted": [
     0,
     1,
@@ -171,21 +171,22 @@
     75,
     202,
     78,
-    203
+    203,
+    80
   ],
-  "postIndex": 171,
-  "lastBrand": "Visa",
-  "lastSector": "services",
-  "lastScore": 4,
+  "postIndex": 172,
+  "lastBrand": "Liquid Death",
+  "lastSector": "food & drink",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "The Home Depot",
     "Guinness",
     "John Deere",
     "Mailchimp",
-    "Visa"
+    "Visa",
+    "Liquid Death"
   ]
 }
