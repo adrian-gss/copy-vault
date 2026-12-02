@@ -1,5 +1,5 @@
 {
-  "counter": 173,
+  "counter": 174,
   "posted": [
     0,
     1,
@@ -173,21 +173,22 @@
     78,
     203,
     80,
-    204
+    204,
+    76
   ],
-  "postIndex": 173,
-  "lastBrand": "Volkswagen",
-  "lastSector": "automotive",
-  "lastScore": 4,
+  "postIndex": 174,
+  "lastBrand": "Guinness",
+  "lastSector": "alcohol",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "John Deere",
     "Mailchimp",
     "Visa",
     "Liquid Death",
-    "Volkswagen"
+    "Volkswagen",
+    "Guinness"
   ]
 }
