@@ -1,5 +1,5 @@
 {
-  "counter": 174,
+  "counter": 175,
   "posted": [
     0,
     1,
@@ -174,21 +174,22 @@
     203,
     80,
     204,
-    76
+    76,
+    205
   ],
-  "postIndex": 174,
-  "lastBrand": "Guinness",
-  "lastSector": "alcohol",
-  "lastScore": 9,
+  "postIndex": 175,
+  "lastBrand": "Western Union",
+  "lastSector": "services",
+  "lastScore": 4,
   "lastTwoHadYear": [
-    false,
-    true
+    true,
+    false
   ],
   "recentBrands": [
-    "Mailchimp",
     "Visa",
     "Liquid Death",
     "Volkswagen",
-    "Guinness"
+    "Guinness",
+    "Western Union"
   ]
 }
