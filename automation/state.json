@@ -1,5 +1,5 @@
 {
-  "counter": 175,
+  "counter": 176,
   "posted": [
     0,
     1,
@@ -175,21 +175,22 @@
     80,
     204,
     76,
-    205
+    205,
+    81
   ],
-  "postIndex": 175,
-  "lastBrand": "Western Union",
-  "lastSector": "services",
-  "lastScore": 4,
+  "postIndex": 176,
+  "lastBrand": "RXBAR",
+  "lastSector": "food & drink",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "Visa",
     "Liquid Death",
     "Volkswagen",
     "Guinness",
-    "Western Union"
+    "Western Union",
+    "RXBAR"
   ]
 }
