@@ -1,5 +1,5 @@
 {
-  "counter": 176,
+  "counter": 177,
   "posted": [
     0,
     1,
@@ -176,21 +176,22 @@
     204,
     76,
     205,
-    81
+    81,
+    206
   ],
-  "postIndex": 176,
-  "lastBrand": "RXBAR",
-  "lastSector": "food & drink",
-  "lastScore": 9,
+  "postIndex": 177,
+  "lastBrand": "Kay Jewelers",
+  "lastSector": "fashion & style",
+  "lastScore": 4,
   "lastTwoHadYear": [
-    false,
-    true
+    true,
+    false
   ],
   "recentBrands": [
-    "Liquid Death",
     "Volkswagen",
     "Guinness",
     "Western Union",
-    "RXBAR"
+    "RXBAR",
+    "Kay Jewelers"
   ]
 }
