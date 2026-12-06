@@ -1,5 +1,5 @@
 {
-  "counter": 177,
+  "counter": 178,
   "posted": [
     0,
     1,
@@ -177,21 +177,22 @@
     76,
     205,
     81,
-    206
+    206,
+    82
   ],
-  "postIndex": 177,
-  "lastBrand": "Kay Jewelers",
-  "lastSector": "fashion & style",
-  "lastScore": 4,
+  "postIndex": 178,
+  "lastBrand": "Duolingo",
+  "lastSector": "technology",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "Volkswagen",
     "Guinness",
     "Western Union",
     "RXBAR",
-    "Kay Jewelers"
+    "Kay Jewelers",
+    "Duolingo"
   ]
 }
