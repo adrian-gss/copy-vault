@@ -1,5 +1,5 @@
 {
-  "counter": 178,
+  "counter": 179,
   "posted": [
     0,
     1,
@@ -178,21 +178,22 @@
     205,
     81,
     206,
-    82
+    82,
+    207
   ],
-  "postIndex": 178,
-  "lastBrand": "Duolingo",
-  "lastSector": "technology",
-  "lastScore": 9,
+  "postIndex": 179,
+  "lastBrand": "Ford",
+  "lastSector": "automotive",
+  "lastScore": 4,
   "lastTwoHadYear": [
-    false,
-    true
+    true,
+    false
   ],
   "recentBrands": [
-    "Guinness",
     "Western Union",
     "RXBAR",
     "Kay Jewelers",
-    "Duolingo"
+    "Duolingo",
+    "Ford"
   ]
 }
