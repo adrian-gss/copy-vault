@@ -1,5 +1,5 @@
 {
-  "counter": 179,
+  "counter": 180,
   "posted": [
     0,
     1,
@@ -179,21 +179,22 @@
     81,
     206,
     82,
-    207
+    207,
+    97
   ],
-  "postIndex": 179,
-  "lastBrand": "Ford",
-  "lastSector": "automotive",
-  "lastScore": 4,
+  "postIndex": 180,
+  "lastBrand": "Estrella Galicia",
+  "lastSector": "alcohol",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "Western Union",
     "RXBAR",
     "Kay Jewelers",
     "Duolingo",
-    "Ford"
+    "Ford",
+    "Estrella Galicia"
   ]
 }
