@@ -1,5 +1,5 @@
 {
-  "counter": 180,
+  "counter": 181,
   "posted": [
     0,
     1,
@@ -180,21 +180,22 @@
     206,
     82,
     207,
-    97
+    97,
+    208
   ],
-  "postIndex": 180,
-  "lastBrand": "Estrella Galicia",
-  "lastSector": "alcohol",
-  "lastScore": 9,
+  "postIndex": 181,
+  "lastBrand": "Kodak",
+  "lastSector": "media & entertainment",
+  "lastScore": 4,
   "lastTwoHadYear": [
-    false,
-    true
+    true,
+    false
   ],
   "recentBrands": [
-    "RXBAR",
     "Kay Jewelers",
     "Duolingo",
     "Ford",
-    "Estrella Galicia"
+    "Estrella Galicia",
+    "Kodak"
   ]
 }
