@@ -1,5 +1,5 @@
 {
-  "counter": 181,
+  "counter": 182,
   "posted": [
     0,
     1,
@@ -181,21 +181,22 @@
     82,
     207,
     97,
-    208
+    208,
+    83
   ],
-  "postIndex": 181,
-  "lastBrand": "Kodak",
-  "lastSector": "media & entertainment",
-  "lastScore": 4,
+  "postIndex": 182,
+  "lastBrand": "Spotify",
+  "lastSector": "technology",
+  "lastScore": 9,
   "lastTwoHadYear": [
-    true,
-    false
+    false,
+    true
   ],
   "recentBrands": [
-    "Kay Jewelers",
     "Duolingo",
     "Ford",
     "Estrella Galicia",
-    "Kodak"
+    "Kodak",
+    "Spotify"
   ]
 }
