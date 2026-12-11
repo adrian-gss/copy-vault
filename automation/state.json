@@ -1,5 +1,5 @@
 {
-  "counter": 182,
+  "counter": 183,
   "posted": [
     0,
     1,
@@ -182,21 +182,22 @@
     207,
     97,
     208,
-    83
+    83,
+    84
   ],
-  "postIndex": 182,
-  "lastBrand": "Spotify",
-  "lastSector": "technology",
+  "postIndex": 183,
+  "lastBrand": "Norwegian Air",
+  "lastSector": "travel & transport",
   "lastScore": 9,
   "lastTwoHadYear": [
-    false,
+    true,
     true
   ],
   "recentBrands": [
-    "Duolingo",
     "Ford",
     "Estrella Galicia",
     "Kodak",
-    "Spotify"
+    "Spotify",
+    "Norwegian Air"
   ]
 }
