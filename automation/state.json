@@ -1,5 +1,5 @@
 {
-  "counter": 183,
+  "counter": 184,
   "posted": [
     0,
     1,
@@ -183,21 +183,22 @@
     97,
     208,
     83,
-    84
+    84,
+    85
   ],
-  "postIndex": 183,
-  "lastBrand": "Norwegian Air",
-  "lastSector": "travel & transport",
+  "postIndex": 184,
+  "lastBrand": "CeraVe",
+  "lastSector": "health & beauty",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Ford",
     "Estrella Galicia",
     "Kodak",
     "Spotify",
-    "Norwegian Air"
+    "Norwegian Air",
+    "CeraVe"
   ]
 }
