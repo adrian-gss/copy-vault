@@ -1,5 +1,5 @@
 {
-  "counter": 184,
+  "counter": 185,
   "posted": [
     0,
     1,
@@ -184,21 +184,22 @@
     208,
     83,
     84,
-    85
+    85,
+    86
   ],
-  "postIndex": 184,
-  "lastBrand": "CeraVe",
-  "lastSector": "health & beauty",
+  "postIndex": 185,
+  "lastBrand": "Xbox Game Pass",
+  "lastSector": "technology",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Estrella Galicia",
     "Kodak",
     "Spotify",
     "Norwegian Air",
-    "CeraVe"
+    "CeraVe",
+    "Xbox Game Pass"
   ]
 }
