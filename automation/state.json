@@ -1,5 +1,5 @@
 {
-  "counter": 185,
+  "counter": 186,
   "posted": [
     0,
     1,
@@ -185,21 +185,22 @@
     83,
     84,
     85,
-    86
+    86,
+    87
   ],
-  "postIndex": 185,
-  "lastBrand": "Xbox Game Pass",
-  "lastSector": "technology",
+  "postIndex": 186,
+  "lastBrand": "Obama 2008",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Kodak",
     "Spotify",
     "Norwegian Air",
     "CeraVe",
-    "Xbox Game Pass"
+    "Xbox Game Pass",
+    "Obama 2008"
   ]
 }
