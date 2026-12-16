@@ -1,5 +1,5 @@
 {
-  "counter": 187,
+  "counter": 188,
   "posted": [
     0,
     1,
@@ -187,21 +187,22 @@
     85,
     86,
     87,
-    101
+    101,
+    100
   ],
-  "postIndex": 187,
-  "lastBrand": "Tourism Australia",
-  "lastSector": "travel & transport",
+  "postIndex": 188,
+  "lastBrand": "Open Arms",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Norwegian Air",
     "CeraVe",
     "Xbox Game Pass",
     "Obama 2008",
-    "Tourism Australia"
+    "Tourism Australia",
+    "Open Arms"
   ]
 }
