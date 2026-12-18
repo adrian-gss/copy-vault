@@ -1,5 +1,5 @@
 {
-  "counter": 189,
+  "counter": 190,
   "posted": [
     0,
     1,
@@ -189,21 +189,22 @@
     87,
     101,
     100,
-    102
+    102,
+    105
   ],
-  "postIndex": 189,
-  "lastBrand": "Tourism New Zealand",
-  "lastSector": "travel & transport",
+  "postIndex": 190,
+  "lastBrand": "Polycam + UNESCO",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Xbox Game Pass",
     "Obama 2008",
     "Tourism Australia",
     "Open Arms",
-    "Tourism New Zealand"
+    "Tourism New Zealand",
+    "Polycam + UNESCO"
   ]
 }
