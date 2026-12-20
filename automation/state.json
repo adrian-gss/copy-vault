@@ -1,5 +1,5 @@
 {
-  "counter": 191,
+  "counter": 192,
   "posted": [
     0,
     1,
@@ -191,21 +191,22 @@
     100,
     102,
     105,
-    103
+    103,
+    88
   ],
-  "postIndex": 191,
-  "lastBrand": "New York State",
-  "lastSector": "travel & transport",
+  "postIndex": 192,
+  "lastBrand": "Obama 2008",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Tourism Australia",
     "Open Arms",
     "Tourism New Zealand",
     "Polycam + UNESCO",
-    "New York State"
+    "New York State",
+    "Obama 2008"
   ]
 }
