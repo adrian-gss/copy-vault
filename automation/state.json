@@ -1,5 +1,5 @@
 {
-  "counter": 193,
+  "counter": 194,
   "posted": [
     0,
     1,
@@ -193,21 +193,22 @@
     105,
     103,
     88,
-    104
+    104,
+    106
   ],
-  "postIndex": 193,
-  "lastBrand": "Ministry of Tourism India",
-  "lastSector": "travel & transport",
+  "postIndex": 194,
+  "lastBrand": "Government of Tuvalu",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Tourism New Zealand",
     "Polycam + UNESCO",
     "New York State",
     "Obama 2008",
-    "Ministry of Tourism India"
+    "Ministry of Tourism India",
+    "Government of Tuvalu"
   ]
 }
