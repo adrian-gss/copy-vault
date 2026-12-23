@@ -1,5 +1,5 @@
 {
-  "counter": 194,
+  "counter": 195,
   "posted": [
     0,
     1,
@@ -194,21 +194,22 @@
     103,
     88,
     104,
-    106
+    106,
+    109
   ],
-  "postIndex": 194,
-  "lastBrand": "Government of Tuvalu",
-  "lastSector": "public interest & culture",
+  "postIndex": 195,
+  "lastBrand": "ITV",
+  "lastSector": "media & entertainment",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Polycam + UNESCO",
     "New York State",
     "Obama 2008",
     "Ministry of Tourism India",
-    "Government of Tuvalu"
+    "Government of Tuvalu",
+    "ITV"
   ]
 }
