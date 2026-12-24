@@ -1,5 +1,5 @@
 {
-  "counter": 195,
+  "counter": 196,
   "posted": [
     0,
     1,
@@ -195,21 +195,22 @@
     88,
     104,
     106,
-    109
+    109,
+    107
   ],
-  "postIndex": 195,
-  "lastBrand": "ITV",
-  "lastSector": "media & entertainment",
+  "postIndex": 196,
+  "lastBrand": "Victoria & Albert Museum",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "New York State",
     "Obama 2008",
     "Ministry of Tourism India",
     "Government of Tuvalu",
-    "ITV"
+    "ITV",
+    "Victoria & Albert Museum"
   ]
 }
