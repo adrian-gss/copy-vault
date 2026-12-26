@@ -1,5 +1,5 @@
 {
-  "counter": 197,
+  "counter": 198,
   "posted": [
     0,
     1,
@@ -197,21 +197,22 @@
     106,
     109,
     107,
-    110
+    110,
+    111
   ],
-  "postIndex": 197,
-  "lastBrand": "Channel 4",
-  "lastSector": "media & entertainment",
+  "postIndex": 198,
+  "lastBrand": "Diesel",
+  "lastSector": "fashion & style",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Ministry of Tourism India",
     "Government of Tuvalu",
     "ITV",
     "Victoria & Albert Museum",
-    "Channel 4"
+    "Channel 4",
+    "Diesel"
   ]
 }
