@@ -1,5 +1,5 @@
 {
-  "counter": 198,
+  "counter": 199,
   "posted": [
     0,
     1,
@@ -198,21 +198,22 @@
     109,
     107,
     110,
-    111
+    111,
+    218
   ],
-  "postIndex": 198,
-  "lastBrand": "Diesel",
-  "lastSector": "fashion & style",
+  "postIndex": 199,
+  "lastBrand": "KFC",
+  "lastSector": "food & drink",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Government of Tuvalu",
     "ITV",
     "Victoria & Albert Museum",
     "Channel 4",
-    "Diesel"
+    "Diesel",
+    "KFC"
   ]
 }
