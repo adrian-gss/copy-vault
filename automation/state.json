@@ -1,5 +1,5 @@
 {
-  "counter": 199,
+  "counter": 200,
   "posted": [
     0,
     1,
@@ -199,21 +199,22 @@
     107,
     110,
     111,
-    218
+    218,
+    98
   ],
-  "postIndex": 199,
-  "lastBrand": "KFC",
-  "lastSector": "food & drink",
+  "postIndex": 200,
+  "lastBrand": "Cemento Sol / UNAMEC",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "ITV",
     "Victoria & Albert Museum",
     "Channel 4",
     "Diesel",
-    "KFC"
+    "KFC",
+    "Cemento Sol / UNAMEC"
   ]
 }
