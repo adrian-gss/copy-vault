@@ -1,5 +1,5 @@
 {
-  "counter": 200,
+  "counter": 201,
   "posted": [
     0,
     1,
@@ -200,21 +200,22 @@
     110,
     111,
     218,
-    98
+    98,
+    219
   ],
-  "postIndex": 200,
-  "lastBrand": "Cemento Sol / UNAMEC",
-  "lastSector": "public interest & culture",
+  "postIndex": 201,
+  "lastBrand": "Nike",
+  "lastSector": "sport",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Victoria & Albert Museum",
     "Channel 4",
     "Diesel",
     "KFC",
-    "Cemento Sol / UNAMEC"
+    "Cemento Sol / UNAMEC",
+    "Nike"
   ]
 }
