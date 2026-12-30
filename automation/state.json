@@ -1,5 +1,5 @@
 {
-  "counter": 201,
+  "counter": 202,
   "posted": [
     0,
     1,
@@ -201,21 +201,22 @@
     111,
     218,
     98,
-    219
+    219,
+    225
   ],
-  "postIndex": 201,
-  "lastBrand": "Nike",
-  "lastSector": "sport",
+  "postIndex": 202,
+  "lastBrand": "Metro Trains Melbourne",
+  "lastSector": "public interest & culture",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Channel 4",
     "Diesel",
     "KFC",
     "Cemento Sol / UNAMEC",
-    "Nike"
+    "Nike",
+    "Metro Trains Melbourne"
   ]
 }
