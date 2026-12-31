@@ -1,5 +1,5 @@
 {
-  "counter": 202,
+  "counter": 203,
   "posted": [
     0,
     1,
@@ -202,21 +202,22 @@
     218,
     98,
     219,
-    225
+    225,
+    229
   ],
-  "postIndex": 202,
-  "lastBrand": "Metro Trains Melbourne",
-  "lastSector": "public interest & culture",
+  "postIndex": 203,
+  "lastBrand": "Dove",
+  "lastSector": "health & beauty",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Diesel",
     "KFC",
     "Cemento Sol / UNAMEC",
     "Nike",
-    "Metro Trains Melbourne"
+    "Metro Trains Melbourne",
+    "Dove"
   ]
 }
