@@ -1,5 +1,5 @@
 {
-  "counter": 203,
+  "counter": 204,
   "posted": [
     0,
     1,
@@ -203,21 +203,22 @@
     98,
     219,
     225,
-    229
+    229,
+    112
   ],
-  "postIndex": 203,
-  "lastBrand": "Dove",
-  "lastSector": "health & beauty",
+  "postIndex": 204,
+  "lastBrand": "Diesel",
+  "lastSector": "fashion & style",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "KFC",
     "Cemento Sol / UNAMEC",
     "Nike",
     "Metro Trains Melbourne",
-    "Dove"
+    "Dove",
+    "Diesel"
   ]
 }
