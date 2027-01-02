@@ -1,5 +1,5 @@
 {
-  "counter": 204,
+  "counter": 205,
   "posted": [
     0,
     1,
@@ -204,21 +204,22 @@
     219,
     225,
     229,
-    112
+    112,
+    232
   ],
-  "postIndex": 204,
-  "lastBrand": "Diesel",
-  "lastSector": "fashion & style",
+  "postIndex": 205,
+  "lastBrand": "Burger King",
+  "lastSector": "food & drink",
   "lastScore": 9,
   "lastTwoHadYear": [
     true,
     true
   ],
   "recentBrands": [
-    "Cemento Sol / UNAMEC",
     "Nike",
     "Metro Trains Melbourne",
     "Dove",
-    "Diesel"
+    "Diesel",
+    "Burger King"
   ]
 }
